@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Promise Day My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #ff9a9e, #fad0c4);
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+    margin-top: 20px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 25px #ff4d6d; }
+}
+
+.poem {
+    color: white;
+    font-size: 18px;
+    max-width: 600px;
+    margin: auto;
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.photo {
+    margin-top: 20px;
+}
+
+.photo img {
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px white;
+}
+
+.gif {
+    margin-top: 20px;
+}
+
+.gif img {
+    width: 200px;
+}
+
+.sparkle {
+    position: fixed;
+    width: 5px;
+    height: 5px;
+    background: white;
+    border-radius: 50%;
+    animation: sparkleAnim 3s linear infinite;
+}
+
+@keyframes sparkleAnim {
+    from {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy Promise Day My Love ❤️</h1>
+
+<div class="poem">
+I promise to hold your hand forever,<br>
+In every storm, in every weather.<br><br>
+
+I promise to stand beside you always,<br>
+Through beautiful nights and hardest days.<br><br>
+
+I promise my heart will always be yours,<br>
+Loving you endlessly, more and more.<br><br>
+
+You are my today, my tomorrow, my life,<br>
+My forever promise, my future wife ❤️
+</div>
+
+<div class="photo">
+<img src="IMG-20250315-WA0024.jpg">
+</div>
+
+<div class="gif">
+<img src="promise.gif">
+</div>
+
+</div>
+
+<script>
+function createSparkle() {
+    const sparkle = document.createElement("div");
+    sparkle.classList.add("sparkle");
+
+    sparkle.style.left = Math.random() * window.innerWidth + "px";
+    sparkle.style.top = "-10px";
+
+    sparkle.style.width = sparkle.style.height =
+        Math.random() * 6 + "px";
+
+    document.body.appendChild(sparkle);
+
+    setTimeout(() => {
+        sparkle.remove();
+    }, 3000);
+}
+
+setInterval(createSparkle, 100);
+</script>
+
+</body>
+</html>
